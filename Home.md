@@ -1,11 +1,11 @@
 
-# 🌀 Right EcoPoints
+#  Right EcoPoints
 
 ### Projetando um futuro revitalizado
 
 ----------
 
-## 🧩 Problema
+##  Problema
 
 O descarte irregular de resíduos sólidos urbanos ainda é um dos principais desafios ambientais do Brasil.  
 Esses resíduos, muitas vezes, não são coletados pelo sistema oficial e acabam sendo destinados a locais inadequados, como lixões, terrenos baldios, valas e córregos urbanos.
@@ -18,7 +18,7 @@ Esses resíduos, muitas vezes, não são coletados pelo sistema oficial e acabam
 
 ----------
 
-## 💡 Justificativa
+##  Justificativa
 
 A crescente preocupação com o meio ambiente exige soluções tecnológicas que promovam a conscientização e o engajamento da população na reciclagem.  
 O **Right EcoPoints** nasce como uma ponte entre cidadãos, cooperativas, coletores e pontos de coleta, incentivando o descarte correto e recompensando quem faz sua parte pelo planeta.
@@ -27,7 +27,7 @@ Além de contribuir para a **redução do impacto ambiental**, o aplicativo busc
 
 ----------
 
-## 🎯 Objetivos
+##  Objetivos
 
 ### Objetivo Geral
 
@@ -44,7 +44,7 @@ Facilitar a conexão entre pessoas no momento de reciclar e/ou coletar lixo de t
 
 ----------
 
-## 🧠 Trabalhos Similares
+##  Trabalhos Similares
 
 -   **Cataki** – conecta catadores a pessoas que desejam descartar resíduos recicláveis corretamente.
     
@@ -58,13 +58,13 @@ O **Right EcoPoints** se diferencia por integrar **benefícios diretos** ao usu�
 ----------
 
 
-## 📱 Funcionalidades do Aplicativo
+##  Funcionalidades do Aplicativo
 
 O **Right EcoPoints** é um aplicativo mobile que conecta cidadãos, pontos de coleta, cooperativas e comércios parceiros, promovendo o descarte correto de resíduos e recompensando quem contribui para um meio ambiente mais sustentável.
 
 ----------
 
-### 🔐 Login e Cadastro
+###  Login e Cadastro
 
 -   O usuário cria uma conta com nome, e-mail e endereço.
     
@@ -75,7 +75,7 @@ O **Right EcoPoints** é um aplicativo mobile que conecta cidadãos, pontos de c
 
 ----------
 
-### 🗓️ Notificações e Lembretes
+###  Notificações e Lembretes
 
 -   O app envia **notificações automáticas** quando há coleta programada na região.
     
@@ -84,7 +84,7 @@ O **Right EcoPoints** é um aplicativo mobile que conecta cidadãos, pontos de c
 
 ----------
 
-### ♻️ Descarte Inteligente com QR Code
+###  Descarte Inteligente com QR Code
 
 Um dos grandes diferenciais do Right EcoPoints é o uso de **QR Codes** para rastrear e validar o descarte correto dos resíduos.
 
@@ -117,7 +117,7 @@ Um dos grandes diferenciais do Right EcoPoints é o uso de **QR Codes** para ras
 
 ----------
 
-### 🏆 Sistema de Pontos, Rankings e Títulos
+###  Sistema de Pontos, Rankings e Títulos
 
 -   Cada descarte válido gera **EcoPoints**, que variam conforme o tipo e o volume do material reciclado.
     
@@ -125,18 +125,18 @@ Um dos grandes diferenciais do Right EcoPoints é o uso de **QR Codes** para ras
     
 -   Os usuários podem conquistar **títulos especiais**, como:
     
-    -   🌱 _Iniciante Sustentável_
+    -    _Iniciante Sustentável_
         
-    -   🌿 _Cidadão Verde_
+    -    _Cidadão Verde_
         
-    -   🏆 _Campeão Sustentável_
+    -    _Campeão Sustentável_
         
 
 Esses títulos aparecem no perfil público do usuário, incentivando o engajamento e a competitividade saudável entre os moradores.
 
 ----------
 
-### 🏪 Parcerias com o Comércio Local
+###  Parcerias com o Comércio Local
 
 -   As **lojas parceiras** podem cadastrar campanhas e **oferecer cupons de desconto** diretamente pelo app.
     
@@ -147,7 +147,7 @@ Esses títulos aparecem no perfil público do usuário, incentivando o engajamen
 
 ----------
 
-### 📊 Painel de Estatísticas
+###  Painel de Estatísticas
 
 -   Exibe gráficos com o **volume total reciclado**, o **impacto ambiental positivo** e o **ranking de desempenho** da cidade.
     
@@ -156,7 +156,7 @@ Esses títulos aparecem no perfil público do usuário, incentivando o engajamen
 
 ----------
 
-### 🧾 Histórico do Usuário
+###  Histórico do Usuário
 
 -   Registro detalhado de todos os descartes realizados (data, tipo de resíduo, local e pontos ganhos).
     
@@ -165,7 +165,7 @@ Esses títulos aparecem no perfil público do usuário, incentivando o engajamen
 
 ----------
 
-### 🔄 Integração com Coletoras e Cooperativas
+###  Integração com Coletoras e Cooperativas
 
 -   As cooperativas podem acessar um **painel administrativo** para validar descartes, acompanhar o fluxo de materiais e gerar relatórios.
     
@@ -174,7 +174,7 @@ Esses títulos aparecem no perfil público do usuário, incentivando o engajamen
 
 ----------
 
-### 💚 Benefícios Gerais
+###  Benefícios Gerais
 
 **Para o cidadão:**
 
@@ -204,7 +204,7 @@ Esses títulos aparecem no perfil público do usuário, incentivando o engajamen
 
 ----------
 
-## 💰 Modelo de Monetização
+##  Modelo de Monetização
 
 1.  **Patrocínio de Lojas Parceiras** – níveis de apoio com benefícios dentro e fora do app.
     
@@ -213,7 +213,7 @@ Esses títulos aparecem no perfil público do usuário, incentivando o engajamen
 
 ----------
 
-## 🌍 Conclusão
+##  Conclusão
 
 O **Right EcoPoints** é mais que um aplicativo — é uma iniciativa para transformar o modo como as pessoas enxergam o lixo.  
 Com tecnologia, gamificação e responsabilidade social, o projeto visa **revitalizar o futuro** e **construir cidades mais limpas, conscientes e conectadas**.
