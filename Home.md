@@ -114,26 +114,6 @@ Um dos grandes diferenciais do Right EcoPoints é o uso de **QR Codes** para ras
         
     -   Esses pontos podem ser trocados por **descontos em lojas parceiras** ou **itens virtuais**, como títulos e medalhas de sustentabilidade.
         
-
-----------
-
-###  Sistema de Pontos, Rankings e Títulos
-
--   Cada descarte válido gera **EcoPoints**, que variam conforme o tipo e o volume do material reciclado.
-    
--   O app exibe um **ranking municipal** dos usuários mais engajados.
-    
--   Os usuários podem conquistar **títulos especiais**, como:
-    
-    -    _Iniciante Sustentável_
-        
-    -    _Cidadão Verde_
-        
-    -    _Campeão Sustentável_
-        
-
-Esses títulos aparecem no perfil público do usuário, incentivando o engajamento e a competitividade saudável entre os moradores.
-
 ----------
 
 ###  Parcerias com o Comércio Local
