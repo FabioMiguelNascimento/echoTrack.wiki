@@ -157,7 +157,7 @@ Um dos grandes diferenciais do Right EcoPoints é o uso de **QR Codes** para ras
     
 -   Atração de novos clientes e fidelização dos atuais.
     
--   Marketing verde (Green Branding) e impacto social positivo.
+-   Selo verde e impacto social positivo.
     
 
 **Para o município:**
