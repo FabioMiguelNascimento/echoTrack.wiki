@@ -4,6 +4,11 @@
 ### Projetando um futuro revitalizado
 
 ----------
+Como instalar o App:
+
+![alt](https://iili.io/fqMPyep.png)
+
+Escane o QrCode acima e irá instalar o app no seu dispostivo.
 
 ##  Problema
 
