@@ -53,7 +53,7 @@ Facilitar a conexão entre pessoas no momento de reciclar e/ou coletar lixo de t
 -   **ReciclaNet** – sistema de pontos de coleta com foco em engajamento local e pontuação por descarte correto.
     
 
-O **Right EcoPoints** se diferencia por integrar **benefícios diretos** ao usuário, **ranking municipal** e **parcerias comerciais locais**, estimulando tanto o engajamento quanto o impacto econômico positivo na comunidade.
+O **Right EcoPoints** se diferencia por integrar **benefícios diretos** ao usuário e **parcerias comerciais locais**, estimulando tanto o engajamento quanto o impacto econômico positivo na comunidade.
 
 ----------
 
@@ -68,21 +68,10 @@ O **Right EcoPoints** é um aplicativo mobile que conecta cidadãos, pontos de c
 
 -   O usuário cria uma conta com nome, e-mail e endereço.
     
--   Durante o cadastro, informa o tipo de residência (casa, condomínio, comércio, etc.) e se deseja receber **alertas de coleta**.
-    
 -   O sistema identifica automaticamente a **região** do usuário e os **pontos de coleta mais próximos**.
     
-
 ----------
 
-###  Notificações e Lembretes
-
--   O app envia **notificações automáticas** quando há coleta programada na região.
-    
--   Também alerta o usuário sobre **eventos de reciclagem**, **mutirões ambientais** e **promoções das lojas parceiras**.
-    
-
-----------
 
 ###  Descarte Inteligente com QR Code
 
@@ -127,14 +116,6 @@ Um dos grandes diferenciais do Right EcoPoints é o uso de **QR Codes** para ras
 
 ----------
 
-###  Painel de Estatísticas
-
--   Exibe gráficos com o **volume total reciclado**, o **impacto ambiental positivo** e o **ranking de desempenho** da cidade.
-    
--   Os dados podem ser compartilhados com prefeituras e cooperativas para **planejamento de políticas públicas**.
-    
-
-----------
 
 ###  Histórico do Usuário
 
